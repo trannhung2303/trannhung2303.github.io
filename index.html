@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhung Tran – Marketing CV</title>
+<meta name="claude:search" content="A personal CV and portfolio website for a senior marketing specialist. Visitors scroll through an introduction, career timeline, campaign results with bar charts, campaign artwork, press coverage, skills and contact details. Deep violet and lime design with a round portrait in the hero, like a resume landing page or online portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--deep:#1a1033;--violet:#6c47ff;--lime:#c6f432;--pink:#ff5c8a;
+--bg:light-dark(#f4f1ff,#110a24);--card:light-dark(#fff,#1f1540);--ink:light-dark(#1a1033,#f4f1ff);
+--muted:light-dark(#514866,#b9b2d3);--line:light-dark(#dedbeb,#33285a);--soft:light-dark(#dcd3ff,#2b1f55);
+--hi:light-dark(#6c47ff,#a994ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,nav,.brand{font-family:"Space Grotesk",system-ui,sans-serif}
+h1,h2,h3{line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:700;margin-bottom:14px}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kicker{color:var(--hi);font-weight:600;font-size:15px;margin-bottom:8px}
+.lead{font-size:18px;color:var(--muted);max-width:64ch}
+.dark{background:var(--deep);color:#f4f1ff}
+.dark .kicker{color:var(--lime)}
+.dark .lead{color:#cbc3ea}
+.src{font-size:13px;color:var(--muted);margin-top:18px}
+.dark .src{color:#a59dc6}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--deep);color:#f4f1ff;border-bottom:1px solid #2e2259}
+header .wrap{display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);max-width:none}
+.brand{font-weight:700;font-size:20px;text-decoration:none;padding:14px 0;flex:none}
+.brand span{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--lime);margin-left:4px}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;padding:14px 10px;font-size:15px;color:#cbc3ea}
+nav a:hover,nav a:focus-visible{color:var(--lime)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+
+/* hero */
+.hero{background:var(--deep);color:#f4f1ff;padding-top:clamp(40px,6vw,80px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(52px,9vw,112px);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
+.role{font-family:"Space Grotesk",sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:500;color:var(--lime);margin-bottom:10px}
+.hero .lead{color:#cbc3ea;margin-bottom:26px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.tags span{border:1.5px solid #4a4170;border-radius:99px;padding:6px 16px;font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(40px,6vw,80px)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;font-family:"Space Grotesk",sans-serif;font-size:16px}
+.btn.p{background:var(--lime);color:var(--deep)}
+.btn.s{border:1.5px solid #8e86b0;color:#f4f1ff}
+.btn:hover{transform:translateY(-1px)}
+.stage{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center;align-self:end}
+.stage .disc{position:absolute;inset:8% 4% -18% 4%;border-radius:50%;background:var(--violet)}
+.stage .ring{position:absolute;inset:0 -4% -26% -4%;border-radius:50%;border:2px dashed #4a4170}
+.stage img{position:absolute;left:12%;top:12%;width:76%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.chip{position:absolute;background:#fff;color:var(--deep);border-radius:16px;padding:10px 14px;box-shadow:0 14px 30px rgba(0,0,0,.25);font-family:"Space Grotesk",sans-serif;line-height:1.1}
+.chip b{display:block;font-size:26px}
+.chip small{font-size:13px;color:#514866}
+.chip.a{left:-2%;top:16%}
+.chip.b{right:-2%;top:44%;background:var(--lime)}
+.chip.c{left:4%;bottom:8%;background:var(--pink);color:#fff}
+.chip.c small{color:#fff}
+
+/* about stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border-radius:20px;overflow:hidden;margin-top:36px}
+.stats div{background:var(--card);padding:26px 22px}
+.num{font-size:clamp(40px,5vw,60px);font-weight:700;line-height:1;color:var(--hi)}
+.stats p{color:var(--muted);margin:8px 0 0}
+
+/* timeline */
+.tl{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.tl li{position:relative;padding-top:34px}
+.tl li::before{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--violet);box-shadow:0 0 0 5px var(--bg)}
+.tl li.now::before{background:var(--lime);box-shadow:0 0 0 5px var(--bg),0 0 0 7px var(--violet)}
+.tl .d{font-size:14px;color:var(--hi);font-weight:600}
+.tl b{display:block;font-family:"Space Grotesk",sans-serif;font-size:20px;line-height:1.2;margin:4px 0 2px}
+.tl .r{font-size:15px;color:var(--muted)}
+@media(max-width:700px){.tl{grid-template-columns:1fr;gap:22px;padding-left:34px}.tl::before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}.tl li{padding-top:0}.tl li::before{left:-34px;top:2px}}
+
+/* spotlight */
+.spot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:start;margin-top:30px}
+.big{background:var(--lime);color:var(--deep);border-radius:24px;padding:32px}
+.big .num{color:var(--deep);font-size:clamp(72px,10vw,120px)}
+.big p{font-size:18px;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cards div{background:#241848;border-radius:18px;padding:20px;display:grid;grid-template-columns:44px 1fr;gap:4px 14px}
+.cards svg{grid-row:span 2;width:44px;height:44px;padding:10px;border-radius:50%;background:var(--violet);stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cards h3{font-size:18px}
+.cards p{margin:0;font-size:15px;color:#cbc3ea}
+
+/* scorecard */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:30px 0}
+.kpis div{background:var(--card);border-radius:18px;padding:20px}
+.kpis .num{font-size:clamp(30px,3.6vw,44px)}
+.kpis p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.tbl{background:var(--card);border-radius:18px;padding:8px 20px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:right;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{font-size:13px;color:var(--muted);font-weight:600}
+tr:last-child td{border:0}
+td.best{color:var(--hi);font-weight:700}
+.more{background:var(--card);border-radius:18px}
+.more summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:60px;padding:0 20px;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:18px;border-radius:18px}
+.more summary::-webkit-details-marker{display:none}
+.more summary small{font-family:Inter,sans-serif;font-weight:500;font-size:14px;color:var(--muted)}
+.more summary i{margin-left:auto;width:36px;height:36px;border-radius:50%;background:var(--violet);position:relative;flex:none;transition:transform .2s}
+.more summary i::before,.more summary i::after{content:"";position:absolute;left:11px;right:11px;top:17px;height:2px;background:#fff}
+.more summary i::after{transform:rotate(90deg)}
+.more[open] summary i{transform:rotate(45deg)}
+.more summary:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.more .tbl{padding-top:0}
+.more .src{padding:0 20px 18px;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.more summary i{transition:none}}
+.verdict{font-size:19px;font-family:"Space Grotesk",sans-serif;font-weight:500;max-width:62ch}
+
+/* case study */
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;margin-top:30px}
+.case .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
+.case .grid2 div{border-top:2px solid var(--line);padding-top:10px}
+.case .grid2 .num{font-size:clamp(34px,4vw,48px)}
+.case .grid2 p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trio img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.trio img:nth-child(2){transform:translateY(-24px)}
+
+/* SEA bars */
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:30px}
+.panel{background:var(--card);border-radius:20px;padding:24px}
+.panel h3{margin-bottom:4px}
+.panel .tag{font-size:14px;color:var(--hi);font-weight:600;margin-bottom:16px}
+.hb{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:12px;margin:12px 0}
+.hb span{font-weight:600;font-family:"Space Grotesk",sans-serif}
+.hb i{display:block;height:36px;border-radius:8px;background:var(--soft);position:relative}
+.hb i b{position:absolute;inset:0 auto 0 0;border-radius:8px;background:#8e86b0}
+.hb.top i b{background:var(--violet)}
+.hb em{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-style:normal;font-weight:700;font-size:15px;color:#fff;font-family:"Space Grotesk",sans-serif}
+.hb.out em{left:auto;right:10px;color:var(--ink)}
+.trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.trip div{border-top:2px solid var(--violet);padding-top:12px}
+.trip p{color:var(--muted);margin:6px 0 0;font-size:15px}
+
+/* business impact */
+.imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.imp article{background:var(--card);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.imp article.feat{background:var(--violet);color:#fff}
+.imp article.feat .num,.imp article.feat .flow span{color:#fff}
+.imp article.feat p{color:#e6e0ff}
+.imp p{margin:0;color:var(--muted)}
+.flow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.flow .num{font-size:clamp(44px,5vw,64px)}
+.flow .from{opacity:.55}
+.flow svg{width:34px;height:34px;flex:none;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.imp .unit{font-family:"Space Grotesk",sans-serif;font-size:18px;font-weight:600}
+.imp .sub{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.imp article.feat .sub{border-color:rgba(255,255,255,.25)}
+.imp .sub b{font-family:"Space Grotesk",sans-serif;font-size:26px;color:var(--hi);margin-right:6px}
+.imp article.feat .sub b{color:var(--lime)}
+@media(max-width:900px){.imp{grid-template-columns:1fr}}
+
+/* gallery */
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:30px}
+.gal figure{flex:none;scroll-snap-align:start;margin:0;max-width:85vw}
+.gal img{border-radius:18px;height:clamp(280px,34vw,380px);width:auto;max-width:85vw;object-fit:cover}
+.gal figcaption{width:0;min-width:100%;margin-top:10px;font-family:"Space Grotesk",sans-serif;font-weight:600}
+.gal figcaption span{display:block;font-family:Inter,sans-serif;font-weight:400;font-size:14px;color:#a59dc6}
+.galnav{display:flex;gap:10px;margin-left:auto}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid #4a4170;background:transparent;color:#f4f1ff;font-size:20px;cursor:pointer}
+.galnav button:hover{background:var(--lime);color:var(--deep);border-color:var(--lime)}
+.ghead{display:flex;align-items:end;gap:20px;flex-wrap:wrap}
+.light-gal .gal figcaption span{color:var(--muted)}
+.light-gal .galnav button{border-color:var(--line);color:var(--ink)}
+.light-gal .galnav button:hover{background:var(--violet);color:#fff;border-color:var(--violet)}
+
+/* community */
+.comm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.comm figure{margin:0;background:var(--card);border-radius:18px;overflow:hidden}
+.comm img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.comm figcaption{padding:14px 16px}
+.comm figcaption b{display:block;font-family:"Space Grotesk",sans-serif;font-size:17px}
+.comm figcaption span{font-size:14px;color:var(--muted)}
+.note{margin-top:18px;background:var(--soft);border-radius:14px;padding:14px 18px;font-size:15px}
+
+/* PR */
+.pr{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;margin-top:30px;align-items:start}
+.grp{margin-bottom:26px}
+.grp h3{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.grp h3 small{background:var(--violet);color:#fff;border-radius:99px;font-size:13px;padding:2px 10px}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{padding:10px 0;border-bottom:1px solid var(--line)}
+.grp li a{font-weight:600;text-decoration-color:var(--hi);text-underline-offset:3px}
+.grp li a:hover{color:var(--hi)}
+.brandbox{background:var(--deep);color:#f4f1ff;border-radius:22px;padding:26px}
+.brandbox .num{color:var(--lime)}
+.brandbox .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.brandbox p{color:#cbc3ea}
+.brandbox img{border-radius:12px;background:#fff;margin-top:14px}
+
+/* earlier */
+.early{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.early article{background:var(--card);border-radius:20px;padding:24px}
+.early .meta{font-size:14px;color:var(--muted);margin:6px 0 14px}
+.early ul{margin:0;padding-left:18px}
+.early li{margin-bottom:8px}
+.early li::marker{color:var(--violet)}
+
+/* skills */
+.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:30px}
+.comp{list-style:none;margin:0;padding:0}
+.comp li{padding:14px 0;border-bottom:1px solid #33285a;font-family:"Space Grotesk",sans-serif;font-size:19px;display:flex;gap:14px;align-items:center}
+.comp li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--lime);flex:none}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools span{background:#241848;border:1px solid #33285a;border-radius:12px;padding:10px 16px;font-size:15px}
+
+/* contact */
+.contact{background:var(--lime);color:var(--deep)}
+.contact .kicker{color:var(--deep)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact h2{font-size:clamp(48px,8vw,96px)}
+.line{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(20px,2.6vw,30px);font-weight:600;overflow-wrap:anywhere;margin:4px 0 18px}
+.line small{display:block;font-size:14px;font-weight:500;opacity:.7}
+.cbox{background:var(--deep);color:#f4f1ff;border-radius:22px;padding:26px}
+.cbox h3{color:var(--lime);margin-bottom:6px;font-size:16px}
+.cbox p{margin-bottom:18px}
+.copy{margin-left:10px;min-height:36px;padding:0 14px;border-radius:99px;border:1.5px solid var(--deep);background:transparent;color:var(--deep);font:600 14px Inter,sans-serif;cursor:pointer;vertical-align:middle}
+.copy:hover{background:var(--deep);color:var(--lime)}
+footer{background:var(--deep);color:#a59dc6;font-size:14px;padding:22px max(5vw,16px);text-align:center}
+
+@media(max-width:900px){
+.hero .wrap,.spot,.case,.pr,.sk,.cgrid{grid-template-columns:1fr}
+.stage{max-width:420px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+.early,.comm{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cmp{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+.cards,.kpis,.early,.comm,.trip{grid-template-columns:1fr}
+.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+.comm{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chip b{font-size:20px}
+}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Nhung Tran<span></span></a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#career">Career</a><a href="#impact">Impact</a><a href="#results">Results</a><a href="#campaigns">Campaigns</a><a href="#platform">Platform</a><a href="#pr">PR</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Hi, I’m Nhung.</h1>
+      <div class="role">Senior Marketing Specialist</div>
+      <p class="lead">10+ years across digital, social, brand and events in Finance and FMCG.</p>
+      <div class="tags"><span>Digital</span><span>Social</span><span>Brand</span><span>Events</span></div>
+      <div class="cta"><a class="btn p" href="#contact">Let’s talk</a><a class="btn s" href="#results">See my results</a></div>
+    </div>
+    <div class="stage">
+      <div class="ring"></div><div class="disc"></div>
+      <img src="assets/img/image1.png" alt="Portrait of Nhung Tran" width="700" height="700">
+      <div class="chip a"><b>10+</b><small>years in marketing</small></div>
+      <div class="chip b"><b>75%+</b><small>lower CPA</small></div>    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="kicker">About me</div>
+    <h2>I build campaigns that turn attention into action.</h2>
+    <p class="lead">Integrated campaigns, multi-channel acquisition, PR and events, built across international companies and agencies in Finance and FMCG.</p>
+    <div class="stats">
+      <div><div class="num">10+</div><p>years in marketing</p></div>
+      <div><div class="num">75%+</div><p>lower cost per acquisition</p></div>
+      <div><div class="num">90%+</div><p>social reach growth</p></div>
+      <div><div class="num">2</div><p>industries: Finance and FMCG</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="career" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Career</div>
+    <h2>My career so far</h2>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<section class="band dark" id="spotlight">
+  <div class="wrap">
+    <div class="kicker">Spotlight · TMGM · Mar 2023 – Oct 2026</div>
+    <h2>Spearheading Vietnam marketing</h2>
+    <div class="spot">
+      <div class="big"><div class="num">75%+</div><p>lower cost per acquisition (CPA) on Meta, TikTok and KOL / partnership channels</p></div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="impact">
+  <div class="wrap">
+    <div class="kicker">At TMGM</div>
+    <h2>Business impact</h2>
+    <div class="imp">
+      <article class="feat">
+        <div class="flow"><span class="num from">0</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span class="num">600+</span></div>
+        <div class="unit">active retail clients</div>
+        <p>Scaled retail marketing clients from 0 to 600+ active clients in 2025.</p>
+        <div class="sub"><b>40+</b>retail traders converted into IB partners</div>
+      </article>
+      <article>
+        <div class="flow"><span class="num from">15</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><span class="num" style="color:var(--hi)">3</span></div>
+        <div class="unit">days to decide</div>
+        <p>Reduced the customer decision cycle from 15 days to 3 days.</p>
+      </article>
+      <article>
+        <div class="flow"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:64px;height:64px;color:var(--hi)"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.3 10.8l7.4-4.6M8.3 13.2l7.4 4.6"/></svg></div>
+        <div class="unit">Referral-based growth</div>
+        <p>Drove referral-based growth, with invite-a-friend campaigns that unlock gifts.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="results" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">TMGM portfolio · 2025 – 2026</div>
+    <h2>Paid media scorecard</h2>
+    <p class="verdict">What worked: Chelsea giveaways gave the cheapest reach and clicks, voucher offers the highest CTR.</p>
+    <div class="kpis">
+      <div><div class="num">$0.46</div><p>CPM, cost per 1,000 impressions</p></div>
+      <div><div class="num">1.15%</div><p>CTR, click-through rate (all clicks)</p></div>
+      <div><div class="num">$0.04</div><p>CPC, cost per click (all clicks)</p></div>
+      <div><div class="num">1.35M</div><p>clicks driven to TMGM</p></div>
+      <div><div class="num">117M</div><p>impressions delivered</p></div>
+    </div>
+    <details class="more" id="more">
+      <summary><span>Campaign breakdown</span><small>4 campaigns</small><i aria-hidden="true"></i></summary>
+      <div class="tbl"><table class="stack" id="score">
+        <thead><tr><th>Campaign</th><th>Impressions</th><th>CTR (link)</th><th>CPM</th><th>CPC (link)</th><th>Result</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p class="src">Source: Meta Ads Manager, TMGM VN ad account (Jan 2025 – Dec 2026). Violet = best in column.</p>
+    </details>
+  </div>
+</section>
+
+<section class="band" id="case" style="padding-top:0">
+  <div class="wrap">
+    <div class="case">
+      <div>
+        <div class="kicker">TMGM case study</div>
+        <h2>Welcome Gift campaign</h2>
+        <p class="lead"><b>The offer:</b> a physical welcome gift for new traders: open an account, deposit from $50 and open any trading position.</p>
+        <div class="grid2">
+          <div><div class="num">395K</div><p>link clicks</p></div>
+          <div><div class="num">1.00%</div><p>link CTR</p></div>
+          <div><div class="num">$0.041</div><p>cost per click</p></div>
+          <div><div class="num">39.5M</div><p>impressions</p></div>
+        </div>
+        <h3>What I optimized</h3>
+        <p style="margin-top:8px">Boosted video: 117K ThruPlays at about $0.002. Sales push: 190 chat conversations at $0.64.</p>
+        <p class="src">Source: Meta Ads Manager, TMGM VN ad account (2025 – 2026). Tiles combine the Brooklyn Welcome Gift and Welcome Gift Set link-click campaigns.</p>
+      </div>
+      <div class="trio">
+        <img src="assets/img/image12.jpeg" alt="TMGM banner: Cùng TMGM Vietnam nhận set quà cực xịn, a gift set with a fan, bottle, T-shirt and umbrella" loading="lazy">
+        <img src="assets/img/image10.jpeg" alt="TMGM banner: Nhận ngay bộ quà tặng TMGM, a gift bag with gift items" loading="lazy">
+        <img src="assets/img/image11.jpeg" alt="TMGM banner: Quà tặng tháng 12, gift items in a basketball bowl" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sea" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">TMGM SEA campaign · 2025</div>
+    <h2>Gift Giveaway: Vietnam vs SEA</h2>
+    <p class="lead">Vietnam had the lowest cost per first-time deposit (FTD) and the best KYC-to-FTD conversion of the three markets.</p>
+    <div class="cmp">
+      <div class="panel"><h3>Cost per FTD (USD)</h3><div class="tag">Lowest cost: Vietnam</div><div id="cpf"></div></div>
+      <div class="panel"><h3>KYC to FTD conversion</h3><div class="tag">Best conversion: Vietnam</div><div id="conv"></div></div>
+    </div>
+    <p class="src">Source: TMGM Gift Giveaway campaign report, Apr – Sep 2025. FTD = first-time deposit; KYC = identity-verified client.</p>
+  </div>
+</section>
+
+<section class="band dark" id="campaigns">
+  <div class="wrap">
+    <div class="ghead">
+      <div><div class="kicker">TMGM portfolio</div><h2>Campaigns in pictures</h2><p class="lead">Vietnam-market promotions, 2025 – 2026</p></div>
+      <div class="galnav"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+    </div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Campaign banners"></div>
+  </div>
+</section>
+
+<section class="band light-gal" id="platform">
+  <div class="wrap">
+    <div class="ghead">
+      <div><div class="kicker">TMGM portfolio</div><h2>Platform &amp; Education</h2><p class="lead">Platform building and education content for Vietnam, 2023 – 2026</p></div>
+      <div class="galnav"><button id="prev2" aria-label="Previous">←</button><button id="next2" aria-label="Next">→</button></div>
+    </div>
+    <div class="gal" id="gal2" tabindex="0" aria-label="Platform and education content"></div>
+  </div>
+</section>
+
+<section class="band" id="community" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">TMGM &amp; XTB portfolio</div>
+    <h2>Content that builds community</h2>
+    <div class="comm" id="comm"></div>
+    <p class="note"><b>Community shout-out:</b> top 3 provinces for welcome-gift recipients: Binh Dinh (77), Binh Duong (61) and Dak Lak (47).</p>
+  </div>
+</section>
+
+<section class="band" id="pr" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">TMGM PR</div>
+    <h2>PR and brand development</h2>
+    <div class="pr">
+      <div id="press"></div>
+      <aside class="brandbox">
+        <h3>Brand development</h3>
+        <div class="two">
+          <div><div class="num">1.5K</div><p>monthly brand searches in Vietnam</p></div>
+          <div><div class="num">2,483</div><p>peak month, July 2023</p></div>
+        </div>
+        <p>Strengthened TMGM brand awareness and search visibility in Vietnam through integrated PR and social media initiatives.</p>
+        <img src="assets/img/image21.png" alt="Ahrefs data for the keyword tmgm: search volume 1.5K, traffic potential 600, global search volume 19K with Vietnam at 1.5K" loading="lazy">
+        <p class="src">Brand data: Ahrefs, keyword “tmgm”. Headlines translated from Vietnamese; outlet names link to the articles.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="earlier" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Earlier chapters</div>
+    <h2>Where I built the foundations</h2>
+    <div class="early" id="early"></div>
+  </div>
+</section>
+
+<section class="band dark" id="skills">
+  <div class="wrap">
+    <div class="kicker">Toolkit</div>
+    <h2>Skills &amp; tools</h2>
+    <div class="sk">
+      <div><h3 style="margin-bottom:8px">Core competencies</h3><ul class="comp" id="comp"></ul></div>
+      <div><h3 style="margin-bottom:16px">Software</h3><div class="tools" id="tools"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <div class="kicker">Contact</div>
+      <h2>Let’s talk</h2>
+      <span class="line"><small>Email</small><a href="mailto:trannhung2303@gmail.com">trannhung2303@gmail.com</a><button class="copy" data-v="trannhung2303@gmail.com" type="button">Copy</button></span>
+      <span class="line"><small>Phone</small><a href="tel:+84978448940">+84 97 844 8940</a><button class="copy" data-v="+84 97 844 8940" type="button">Copy</button></span>
+    </div>
+    <div class="cbox">
+      <h3>Education</h3>
+      <p><b>Bachelor of Business Administration</b><br>University of Finance &amp; Marketing · 2016</p>
+      <h3>Languages</h3>
+      <p style="margin:0">Vietnamese – Native<br>English – Good working proficiency</p>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Nhung Tran · Senior Marketing Specialist</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+
+/* career steps */
+const jobs = [
+  ["Jan 2016 – Dec 2018","Engage Plus Event Agency","Account Executive"],
+  ["Dec 2018 – May 2019","Kao Corporation","Trade Marketing Specialist"],
+  ["Jan 2020 – Feb 2023","XTB","Senior Marketing Specialist"],
+  ["Mar 2023 – Oct 2026","TMGM","Senior Marketing Specialist",1]
+];
+$("tl").innerHTML = jobs.map(([d, co, r, now]) => `<li${now ? ' class="now"' : ""}><div class="d">${d}</div><b>${co}</b><div class="r">${r}</div></li>`).join("");
+
+/* spotlight cards */
+const ic = {
+  bulb:'<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
+  chat:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/>',
+  chart:'<path d="M3 3v18h18M7 15l4-4 3 3 5-6"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6 6 0 0 1 3.5 5.5"/>',
+  act:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'
+};
+const cards = [
+  ["bulb","Strategy","Vietnam campaign planning and growth strategy"],
+  ["chat","Content","Facebook, Instagram, YouTube and Telegram"],
+  ["chart","Paid media","Meta and TikTok campaigns, optimized for CPA"],
+  ["users","Partners","Sales teams, KOLs/KOCs, media and vendors"],
+  ["act","Budget","Local budgets, resources and performance"],
+  ["globe","PR","Coverage in VnExpress, Vietstock, Thesaigontimes and SGGP"]
+];
+$("cards").innerHTML = cards.map(([i, h, p]) => `<div><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg><h3>${h}</h3><p>${p}</p></div>`).join("");
+
+/* scorecard; best per column marked */
+const rows = [
+  ["Welcome Gift · Oct 2025 – 2026","27.6M","0.91%","$0.32","$0.035","251.6K link clicks"],
+  ["Chelsea FC campaigns (3)","34.2M","0.76%","$0.22","$0.029","259.7K link clicks"],
+  ["Got It For You · 2026","6.6M","1.49%","$0.50","$0.034","98.1K link clicks"],
+  ["Telegram Cashback Promo · Jun 2025","7.0M","0.95%","$0.31","$0.033","65.9K link clicks"]
+];
+const n = s => parseFloat(s.replace(/[^0-9.]/g, ""));
+const dir = [0, 1, 1, -1, -1, 1];
+const best = dir.map((d, c) => d ? rows.reduce((b, r, i) => (d > 0 ? n(r[c]) > n(rows[b][c]) : n(r[c]) < n(rows[b][c])) ? i : b, 0) : -1);
+$("score").tBodies[0].innerHTML = rows.map((r, i) => `<tr>${r.map((v, c) => `<td${best[c] === i ? ' class="best"' : ""}>${v}</td>`).join("")}</tr>`).join("");
+
+/* SEA bars */
+const hbars = (el, data, fmt, max) => $(el).innerHTML = data.map(([k, v], i) => {
+  const w = v / max * 100;
+  return `<div class="hb${i === 0 ? " top" : ""}${w < 30 ? " out" : ""}"><span>${k}</span><i><b style="width:${w}%"></b><em>${fmt(v)}</em></i></div>`;
+}).join("");
+hbars("cpf", [["VN",44.58],["TH",67.69],["MY & ID",356.32]], v => "$" + v.toFixed(2), 356.32);
+hbars("conv", [["VN",77.9],["TH",56.5],["MY & ID",15.2]], v => v + "%", 100);
+
+/* gallery */
+const gal = [
+  ["new1.jpg","Got It For You","TMGM Got It For You poster: trade 1 lot and get a 300K e-voucher for dining, shopping, health and entertainment brands"],
+  ["new2.jpg","Got It For You","TMGM banner: We Got It for You, a 300K Got It voucher reward for new users, March to June 2026"],
+  ["new3.jpg","Welcome Gift Campaign","TMGM banner: Nhận ngay bộ quà tặng TMGM, a branded smartwatch, bottle and handheld fan on a court"],
+  ["new4.jpg","Turbo Rewards Challenge","TMGM banner: Thử thách bứt tốc nhận thưởng, a rain jacket, power bank, Bluetooth tracker and 300K voucher, July to September 2026"],
+  ["new5.webp","Chelsea Tickets Giveaway","TMGM and Chelsea FC banner: Đi London xem trực tiếp Chelsea cùng TMGM, a Chelsea v Liverpool match ticket and a plane over London"],
+  ["new6.webp","Chelsea Tickets Giveaway","TMGM and Chelsea FC banner: from $50, go to London to watch Chelsea live, with a stadium, Big Ben and Tower Bridge on a globe"],
+  ["image8.jpeg","Got It For You","TMGM Got It For You banner: a claw machine full of 300K vouchers"],
+  ["image9.jpeg","Reward Your First Trade","TMGM banner: Thưởng ngay từ giao dịch đầu tiên, a thermos cup and speaker on a football pitch"]
+];
+const edu = [
+  ["edu12.jpg","Next-Gen Trading Platform","TMGM banner: Nền tảng giao dịch thế hệ mới, a trading app with 12,000+ instruments, 50 USD minimum deposit and 150+ countries"],
+  ["edu13.jpg","Your Trusted Broker","TMGM banner: Nhà môi giới đáng tin cậy nhất của bạn, a hand holding a phone showing the TMGM website"],
+  ["edu8.jpg","TMGM Cent Account","TMGM banner: Tài khoản TMGM Cent, a phone showing the trading app with cent coins, from 15 USD on MT4 and MT5"],
+  ["edu10.jpg","TradingView Integration","TMGM banner: Nâng cấp giao dịch với TradingView, a phone showing a XAUUSD chart"],
+  ["edu15.jpg","MT5 Mobile Login Guide","TMGM banner: Hướng dẫn đăng nhập vào nền tảng MT5 di động, two phones with MetaTrader 5"],
+  ["edu17.jpg","Personalized Deposit & Withdrawal","TMGM banner: Cá nhân hoá giao diện nạp rút tại TMGM, a phone showing the deposit page"],
+  ["edu11.jpg","Trade the Largest Market","TMGM banner: Giao dịch trên thị trường tài chính lớn nhất, a 3D chart with buy and sell buttons and coins"],
+  ["edu9.jpg","Choosing Your Leverage","TMGM education post: Đòn bẩy bao nhiêu là phù hợp với bạn, a phone showing leverage options from 1:20 to 1:1000"]
+];
+const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+const gallery = (id, prev, next, items) => {
+  const g = $(id);
+  g.innerHTML = items.map(([f, c, a]) => `<figure><img src="assets/img/${f}" alt="${a}" loading="lazy"><figcaption>${c.replace("&","&amp;")}<span>TMGM Vietnam</span></figcaption></figure>`).join("");
+  const step = d => g.scrollBy({left: d * (g.querySelector("figure").offsetWidth + 16), behavior: reduce()});
+  $(prev).addEventListener("click", () => step(-1));
+  $(next).addEventListener("click", () => step(1));
+  g.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+};
+gallery("gal", "prev", "next", gal);
+gallery("gal2", "prev2", "next2", edu);
+
+/* community */
+const comm = [
+  ["xtb-memes.webp","New Year trader memes","XTB Vietnam · trader types for 2023","XTB Vietnam Facebook post: four cat statue photos captioned with trader types for the new year"],
+  ["image18.jpeg","Trader memes","Playful #memetrade posts","TMGM trader meme graphic about selling gold"],
+  ["image20.jpeg","Community shout-outs","Celebrating our traders","TMGM community post about the top 3 provinces for welcome gift recipients"],
+  ["michelin.webp","MICHELIN Guide Vietnam 2023","TMGM on stage at the awards night","TMGM presented on the big screen at the MICHELIN Guide Vietnam 2023 ceremony, with the hosts and the Michelin mascot on stage"]
+];
+$("comm").innerHTML = comm.map(([f, h, s, a]) => `<figure><img src="assets/img/${f}" alt="${a}" loading="lazy"><figcaption><b>${h}</b><span>${s}</span></figcaption></figure>`).join("");
+
+/* press */
+const press = [
+  ["Chelsea FC partnership", [
+    ["SGGP Thể thao","Chelsea FC partners with an Australian financial group","https://thethao.sggp.org.vn/chelsea-fc-dat-duoc-thoa-thuan-hop-tac-voi-tap-doan-tai-chinh-cua-australia-post700141.html"],
+    ["Bongda.com.vn","TMGM brings a signed Chelsea shirt to Vietnam","https://bongda.com.vn/tmgm-mang-chiec-ao-hiem-co-day-du-chu-ky-cau-thu-chelsea-ve-viet-nam-d731483.html"],
+    ["Saigon Times","The signed Chelsea shirt arrives in Vietnam","https://thesaigontimes.vn/tmgm-mang-chiec-ao-hiem-co-day-du-chu-ky-cau-thu-chelsea-ve-viet-nam"]]],
+  ["AFF and football sponsorship", [
+    ["VFF","Official online trading platform of the AFF Suzuki Cup 2020","https://vff.org.vn/tmgm-chinh-thuc-tro-thanh-nen-tang-giao-dich-truc-tuyen-chinh-thuc-cua-aff-suzuki-cup-2020"],
+    ["Saigon Times","Why AFF became TMGM’s sponsorship focus","https://thesaigontimes.vn/vi-sao-aff-lai-tro-thanh-tam-diem-tai-tro-cua-tap-doan-tmgm"],
+    ["VnExpress","Four interesting things about the AFF Cup","https://vnexpress.net/bon-dieu-thu-vi-ve-aff-cup-4603630.html"],
+    ["Vietstock","TMGM continues to support Southeast Asian sports","https://vietstock.vn/2023/05/tmgm-tiep-tuc-dong-hanh-cung-the-thao-dong-nam-a-4645-1074312.htm"]]],
+  ["Company growth", [
+    ["Tin nhanh chứng khoán","TMGM posts outstanding growth in Q1 2023","https://tinnhanhchungkhoan.vn/tmgm-tang-truong-vuot-bac-trong-quy-1-nam-2023-post322873.html"],
+    ["Saigon Times","TMGM’s 10-year journey of responsible growth","https://thesaigontimes.vn/tmgm-va-chang-duong-phat-trien-10-nam-giau-trach-nhiem"]]]
+];
+$("press").innerHTML = press.map(([g, items]) => `<div class="grp"><h3>${g}<small>${items.length}</small></h3><ul>${items.map(([o, h, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${o}</a> · ${h}</li>`).join("")}</ul></div>`).join("");
+
+/* earlier chapters */
+const early = [
+  ["XTB","Senior Marketing Specialist · Jan 2020 – Feb 2023",["Offline events and online webinars for Vietnam","Social growth on Facebook, YouTube and TikTok (+90% reach)","Landing pages, email workflows and automated notifications","EDM content tuned for open and click-through rate"]],
+  ["Kao Corporation","Trade Marketing Specialist · Dec 2018 – May 2019",["Data-led campaign proposals to hit sell-in and sell-out targets","POP development aligned with brand strategy","POSM and promotion costs kept on budget","Coordination across purchasing, factory, logistics and sales"]],
+  ["Engage Plus","Account Executive · Jan 2016 – Dec 2018",["Proposals and detailed master plans for brand events","Budget control, POSM production and team management","Client reporting and stakeholder relationships","Tien Vua Noodle Roadshow in the Mekong Delta"]]
+];
+$("early").innerHTML = early.map(([c, m, l]) => `<article><h3>${c}</h3><div class="meta">${m}</div><ul>${l.map(x => `<li>${x}</li>`).join("")}</ul></article>`).join("");
+
+/* skills */
+$("comp").innerHTML = ["Digital Marketing & Integrated Campaign Management","Content Planning & Social Media Management","Brand Communication & PR","Basic SEO & Content Optimization","Event & Webinar Management","Customer Engagement & Communication"].map(s => `<li>${s.replace("&","&amp;")}</li>`).join("");
+$("tools").innerHTML = ["CRM","Salesforce","HubSpot","VidIQ","Ahrefs","Figma","ChatGPT","Claude","Canva","Meta Business Suite & Ads Manager","TikTok Business Suite & Ads Manager"].map(s => `<span>${s.replace("&","&amp;")}</span>`).join("");
+
+/* copy buttons */
+document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(b.dataset.v); b.textContent = "Copied"; }
+  catch { b.textContent = "Copy failed"; }
+  setTimeout(() => b.textContent = "Copy", 1600);
+}));
+}
+</script>
+</body>
+</html>
