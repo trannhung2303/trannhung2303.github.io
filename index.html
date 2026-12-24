@@ -53,8 +53,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .hero h1{font-size:clamp(52px,9vw,112px);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
 .role{font-family:"Space Grotesk",sans-serif;font-size:clamp(22px,2.6vw,30px);font-weight:500;color:var(--lime);margin-bottom:10px}
 .hero .lead{color:#cbc3ea;margin-bottom:26px}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
-.tags span{border:1.5px solid #4a4170;border-radius:99px;padding:6px 16px;font-size:15px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(40px,6vw,80px)}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;font-family:"Space Grotesk",sans-serif;font-size:16px}
 .btn.p{background:var(--lime);color:var(--deep)}
@@ -68,9 +66,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offse
 .chip b{display:block;font-size:26px}
 .chip small{font-size:13px;color:#514866}
 .chip.a{left:-2%;top:16%}
-.chip.b{right:-2%;top:44%;background:var(--lime)}
-.chip.c{left:4%;bottom:8%;background:var(--pink);color:#fff}
-.chip.c small{color:#fff}
+.pill{position:absolute;display:flex;align-items:center;gap:8px;border-radius:99px;padding:10px 18px;font:600 17px/1 "Space Grotesk",sans-serif;box-shadow:0 14px 30px rgba(0,0,0,.25);color:var(--deep);background:#fff}
+.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor;opacity:.7}
+.pill.d{right:-2%;top:8%;background:var(--lime)}
+.pill.s{right:-6%;top:46%}
+.pill.b{right:6%;bottom:6%;background:var(--pink);color:#fff}
+.pill.e{left:-4%;top:58%;background:#dcd3ff}
 
 /* about stats */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border-radius:20px;overflow:hidden;margin-top:36px}
@@ -250,7 +251,7 @@ footer{background:var(--deep);color:#a59dc6;font-size:14px;padding:22px max(5vw,
 .cards,.kpis,.early,.comm,.trip{grid-template-columns:1fr}
 .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
 .comm{grid-template-columns:repeat(2,minmax(0,1fr))}
-.chip b{font-size:20px}
+.chip b{font-size:20px}.pill{font-size:15px;padding:8px 14px}
 }
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted)}.stack td:empty{display:none}}
 </style>
@@ -273,14 +274,17 @@ footer{background:var(--deep);color:#a59dc6;font-size:14px;padding:22px max(5vw,
       <h1>Hi, I’m Nhung.</h1>
       <div class="role">Senior Marketing Specialist</div>
       <p class="lead">10+ years across digital, social, brand and events in Finance and FMCG.</p>
-      <div class="tags"><span>Digital</span><span>Social</span><span>Brand</span><span>Events</span></div>
       <div class="cta"><a class="btn p" href="#contact">Let’s talk</a><a class="btn s" href="#results">See my results</a></div>
     </div>
     <div class="stage">
       <div class="ring"></div><div class="disc"></div>
       <img src="assets/img/image1.png" alt="Portrait of Nhung Tran" width="700" height="700">
       <div class="chip a"><b>10+</b><small>years in marketing</small></div>
-      <div class="chip b"><b>75%+</b><small>lower CPA</small></div>    </div>
+      <div class="pill d">Digital</div>
+      <div class="pill s">Social</div>
+      <div class="pill b">Brand</div>
+      <div class="pill e">Events</div>
+    </div>
   </div>
 </section>
 
