@@ -699,9 +699,8 @@ const apply = () => {
   b.setAttribute("aria-label", lang === "vi" ? "Switch to English" : "Chuyển sang tiếng Việt");
 };
 const q = new URLSearchParams(location.search).get("lang");
-let saved = null; try { saved = localStorage.getItem("lang"); } catch {}
-lang = q === "vi" || q === "en" ? q : saved === "vi" ? "vi" : "en";
-document.getElementById("lang").addEventListener("click", () => { lang = lang === "vi" ? "en" : "vi"; try { localStorage.setItem("lang", lang); } catch {} apply(); });
+lang = q === "vi" ? "vi" : "en";
+document.getElementById("lang").addEventListener("click", () => { lang = lang === "vi" ? "en" : "vi"; apply(); });
 apply();
 })();
 </script>
